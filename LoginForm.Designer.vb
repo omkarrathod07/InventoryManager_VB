@@ -33,7 +33,7 @@ Partial Class LoginForm
         'txtUsername
         '
         Me.txtUsername.Font = New System.Drawing.Font("Microsoft Sans Serif", 16.2!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
-        Me.txtUsername.Location = New System.Drawing.Point(239, 94)
+        Me.txtUsername.Location = New System.Drawing.Point(239, 116)
         Me.txtUsername.Name = "txtUsername"
         Me.txtUsername.Size = New System.Drawing.Size(331, 38)
         Me.txtUsername.TabIndex = 0
@@ -41,7 +41,7 @@ Partial Class LoginForm
         'txtPassword
         '
         Me.txtPassword.Font = New System.Drawing.Font("Microsoft Sans Serif", 16.2!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
-        Me.txtPassword.Location = New System.Drawing.Point(239, 164)
+        Me.txtPassword.Location = New System.Drawing.Point(239, 192)
         Me.txtPassword.Name = "txtPassword"
         Me.txtPassword.PasswordChar = Global.Microsoft.VisualBasic.ChrW(42)
         Me.txtPassword.Size = New System.Drawing.Size(331, 38)
@@ -71,7 +71,7 @@ Partial Class LoginForm
         '
         Me.Label1.AutoSize = True
         Me.Label1.Font = New System.Drawing.Font("Microsoft Sans Serif", 16.2!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
-        Me.Label1.Location = New System.Drawing.Point(81, 97)
+        Me.Label1.Location = New System.Drawing.Point(314, 81)
         Me.Label1.Name = "Label1"
         Me.Label1.Size = New System.Drawing.Size(152, 32)
         Me.Label1.TabIndex = 4
@@ -81,11 +81,11 @@ Partial Class LoginForm
         '
         Me.Label2.AutoSize = True
         Me.Label2.Font = New System.Drawing.Font("Microsoft Sans Serif", 16.2!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
-        Me.Label2.Location = New System.Drawing.Point(81, 167)
+        Me.Label2.Location = New System.Drawing.Point(330, 157)
         Me.Label2.Name = "Label2"
         Me.Label2.Size = New System.Drawing.Size(146, 32)
         Me.Label2.TabIndex = 5
-        Me.Label2.Text = "Passward:"
+        Me.Label2.Text = "Password:"
         '
         'LoginForm
         '
