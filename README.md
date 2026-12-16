@@ -1,10 +1,5 @@
 # Suchi – Inventory Management System
 
-![Platform](https://shields.io)
-![Framework](https://shields.io)
-![Language](https://shields.io)
-![Database](https://shields.io)
-
 **Suchi** is a role-based desktop Inventory Management System built with **VB.NET (.NET Framework 4.8)** and **SQL Server LocalDB (`.mdf`)**. It streamlines stock tracking, enforces position-based access control across staff accounts, and generates formatted multi-page inventory valuation reports without requiring an external database server.
 
 ---
