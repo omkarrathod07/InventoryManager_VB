@@ -1,5 +1,5 @@
 ﻿<Global.Microsoft.VisualBasic.CompilerServices.DesignerGenerated()> _
-Partial Class Inventory
+Partial Class Product
     Inherits System.Windows.Forms.Form
 
     'Form overrides dispose to clean up the component list.
@@ -22,7 +22,7 @@ Partial Class Inventory
     'Do not modify it using the code editor.
     <System.Diagnostics.DebuggerStepThrough()> _
     Private Sub InitializeComponent()
-        Dim resources As System.ComponentModel.ComponentResourceManager = New System.ComponentModel.ComponentResourceManager(GetType(Inventory))
+        Dim resources As System.ComponentModel.ComponentResourceManager = New System.ComponentModel.ComponentResourceManager(GetType(Product))
         Me.txtID = New System.Windows.Forms.TextBox()
         Me.txtName = New System.Windows.Forms.TextBox()
         Me.cmbCategory = New System.Windows.Forms.ComboBox()
@@ -34,6 +34,7 @@ Partial Class Inventory
         Me.btnDelete = New System.Windows.Forms.Button()
         Me.btnClear = New System.Windows.Forms.Button()
         Me.dgvProducts = New System.Windows.Forms.DataGridView()
+        Me.btnLogout = New System.Windows.Forms.Button()
         CType(Me.dgvProducts, System.ComponentModel.ISupportInitialize).BeginInit()
         Me.SuspendLayout()
         '
@@ -103,10 +104,17 @@ Partial Class Inventory
         Me.dgvProducts.RowTemplate.Height = 24
         Me.dgvProducts.SelectionMode = System.Windows.Forms.DataGridViewSelectionMode.FullRowSelect
         '
-        'Inventory
+        'btnLogout
+        '
+        resources.ApplyResources(Me.btnLogout, "btnLogout")
+        Me.btnLogout.Name = "btnLogout"
+        Me.btnLogout.UseVisualStyleBackColor = True
+        '
+        'Product
         '
         resources.ApplyResources(Me, "$this")
         Me.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font
+        Me.Controls.Add(Me.btnLogout)
         Me.Controls.Add(Me.dgvProducts)
         Me.Controls.Add(Me.btnClear)
         Me.Controls.Add(Me.btnDelete)
@@ -118,7 +126,7 @@ Partial Class Inventory
         Me.Controls.Add(Me.cmbCategory)
         Me.Controls.Add(Me.txtName)
         Me.Controls.Add(Me.txtID)
-        Me.Name = "Inventory"
+        Me.Name = "Product"
         CType(Me.dgvProducts, System.ComponentModel.ISupportInitialize).EndInit()
         Me.ResumeLayout(False)
         Me.PerformLayout()
@@ -136,4 +144,5 @@ Partial Class Inventory
     Friend WithEvents btnDelete As Button
     Friend WithEvents btnClear As Button
     Friend WithEvents dgvProducts As DataGridView
+    Friend WithEvents btnLogout As Button
 End Class

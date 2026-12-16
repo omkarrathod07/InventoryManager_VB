@@ -1,8 +1,68 @@
 ﻿Imports System.Data.SqlClient
 
-Public Class Inventory
+Public Class Product
     Private connString As String = "Data Source=(LocalDB)\MSSQLLocalDB;AttachDbFilename=|DataDirectory|\InventoryDB.mdf;Integrated Security=True"
+    Private CurrentUserRole As String
+    Private isLoggingOut As Boolean = False
 
+    ' Constructor accepting the logged-in user's role
+    Public Sub New(role As String)
+        InitializeComponent()
+        CurrentUserRole = role
+    End Sub
+
+    Private Sub Product_Load(sender As Object, e As EventArgs) Handles MyBase.Load
+        Me.Text = "Inventory Management System - Logged in as: " & CurrentUserRole
+        ApplyRolePermissions()
+        LoadData()
+    End Sub
+
+    ' Restrict button access based on position
+    Private Sub ApplyRolePermissions()
+        Select Case CurrentUserRole
+            Case "Admin"
+                btnAdd.Enabled = True
+                btnUpdate.Enabled = True
+                btnDelete.Enabled = True
+
+            Case "Staff A"
+                ' Staff A: Add and Update only
+                btnAdd.Enabled = True
+                btnUpdate.Enabled = True
+                btnDelete.Enabled = False
+
+            Case "Staff B"
+                ' Staff B: Delete only
+                btnAdd.Enabled = False
+                btnUpdate.Enabled = False
+                btnDelete.Enabled = True
+
+                txtName.ReadOnly = True
+                cmbCategory.Enabled = False
+                txtQty.ReadOnly = True
+                txtPrice.ReadOnly = True
+
+            Case Else
+                btnAdd.Enabled = False
+                btnUpdate.Enabled = False
+                btnDelete.Enabled = False
+        End Select
+    End Sub
+
+    ' Logout button returns to LoginForm
+    Private Sub btnLogout_Click(sender As Object, e As EventArgs) Handles btnLogout.Click
+        isLoggingOut = True
+        Dim login As New LoginForm()
+        login.Show()
+        Me.Close()
+    End Sub
+
+    ' Closes the entire app if the user clicks the top-right 'X' button
+    Private Sub Product_FormClosed(sender As Object, e As FormClosedEventArgs) Handles MyBase.FormClosed
+        If Not isLoggingOut Then
+            Application.Exit()
+        End If
+    End Sub
     Private Sub Form1_Load(sender As Object, e As EventArgs) Handles MyBase.Load
         LoadData()
     End Sub
@@ -124,4 +184,12 @@ Public Class Inventory
         End If
         Return True
     End Function
+
+    Private Sub txtQty_TextChanged(sender As Object, e As EventArgs) Handles txtQty.TextChanged
+
+    End Sub
+
+    Private Sub txtPrice_TextChanged(sender As Object, e As EventArgs) Handles txtPrice.TextChanged
+
+    End Sub
 End Class
