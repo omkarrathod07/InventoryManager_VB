@@ -1,5 +1,5 @@
 ﻿<Global.Microsoft.VisualBasic.CompilerServices.DesignerGenerated()> _
-Partial Class Form1
+Partial Class Inventory
     Inherits System.Windows.Forms.Form
 
     'Form overrides dispose to clean up the component list.
@@ -22,10 +22,118 @@ Partial Class Form1
     'Do not modify it using the code editor.
     <System.Diagnostics.DebuggerStepThrough()> _
     Private Sub InitializeComponent()
-        components = New System.ComponentModel.Container()
+        Dim resources As System.ComponentModel.ComponentResourceManager = New System.ComponentModel.ComponentResourceManager(GetType(Inventory))
+        Me.txtID = New System.Windows.Forms.TextBox()
+        Me.txtName = New System.Windows.Forms.TextBox()
+        Me.cmbCategory = New System.Windows.Forms.ComboBox()
+        Me.txtQty = New System.Windows.Forms.TextBox()
+        Me.txtPrice = New System.Windows.Forms.TextBox()
+        Me.txtSearch = New System.Windows.Forms.TextBox()
+        Me.btnAdd = New System.Windows.Forms.Button()
+        Me.btnUpdate = New System.Windows.Forms.Button()
+        Me.btnDelete = New System.Windows.Forms.Button()
+        Me.btnClear = New System.Windows.Forms.Button()
+        Me.dgvProducts = New System.Windows.Forms.DataGridView()
+        CType(Me.dgvProducts, System.ComponentModel.ISupportInitialize).BeginInit()
+        Me.SuspendLayout()
+        '
+        'txtID
+        '
+        resources.ApplyResources(Me.txtID, "txtID")
+        Me.txtID.Name = "txtID"
+        Me.txtID.ReadOnly = True
+        '
+        'txtName
+        '
+        resources.ApplyResources(Me.txtName, "txtName")
+        Me.txtName.Name = "txtName"
+        '
+        'cmbCategory
+        '
+        resources.ApplyResources(Me.cmbCategory, "cmbCategory")
+        Me.cmbCategory.FormattingEnabled = True
+        Me.cmbCategory.Items.AddRange(New Object() {resources.GetString("cmbCategory.Items"), resources.GetString("cmbCategory.Items1"), resources.GetString("cmbCategory.Items2"), resources.GetString("cmbCategory.Items3")})
+        Me.cmbCategory.Name = "cmbCategory"
+        '
+        'txtQty
+        '
+        resources.ApplyResources(Me.txtQty, "txtQty")
+        Me.txtQty.Name = "txtQty"
+        '
+        'txtPrice
+        '
+        resources.ApplyResources(Me.txtPrice, "txtPrice")
+        Me.txtPrice.Name = "txtPrice"
+        '
+        'txtSearch
+        '
+        resources.ApplyResources(Me.txtSearch, "txtSearch")
+        Me.txtSearch.Name = "txtSearch"
+        '
+        'btnAdd
+        '
+        resources.ApplyResources(Me.btnAdd, "btnAdd")
+        Me.btnAdd.Name = "btnAdd"
+        Me.btnAdd.UseVisualStyleBackColor = True
+        '
+        'btnUpdate
+        '
+        resources.ApplyResources(Me.btnUpdate, "btnUpdate")
+        Me.btnUpdate.Name = "btnUpdate"
+        Me.btnUpdate.UseVisualStyleBackColor = True
+        '
+        'btnDelete
+        '
+        resources.ApplyResources(Me.btnDelete, "btnDelete")
+        Me.btnDelete.Name = "btnDelete"
+        Me.btnDelete.UseVisualStyleBackColor = True
+        '
+        'btnClear
+        '
+        resources.ApplyResources(Me.btnClear, "btnClear")
+        Me.btnClear.Name = "btnClear"
+        Me.btnClear.UseVisualStyleBackColor = True
+        '
+        'dgvProducts
+        '
+        resources.ApplyResources(Me.dgvProducts, "dgvProducts")
+        Me.dgvProducts.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize
+        Me.dgvProducts.Name = "dgvProducts"
+        Me.dgvProducts.ReadOnly = True
+        Me.dgvProducts.RowTemplate.Height = 24
+        Me.dgvProducts.SelectionMode = System.Windows.Forms.DataGridViewSelectionMode.FullRowSelect
+        '
+        'Inventory
+        '
+        resources.ApplyResources(Me, "$this")
         Me.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font
-        Me.ClientSize = New System.Drawing.Size(800, 450)
-        Me.Text = "Form1"
+        Me.Controls.Add(Me.dgvProducts)
+        Me.Controls.Add(Me.btnClear)
+        Me.Controls.Add(Me.btnDelete)
+        Me.Controls.Add(Me.btnUpdate)
+        Me.Controls.Add(Me.btnAdd)
+        Me.Controls.Add(Me.txtSearch)
+        Me.Controls.Add(Me.txtPrice)
+        Me.Controls.Add(Me.txtQty)
+        Me.Controls.Add(Me.cmbCategory)
+        Me.Controls.Add(Me.txtName)
+        Me.Controls.Add(Me.txtID)
+        Me.Name = "Inventory"
+        CType(Me.dgvProducts, System.ComponentModel.ISupportInitialize).EndInit()
+        Me.ResumeLayout(False)
+        Me.PerformLayout()
+
     End Sub
 
+    Friend WithEvents txtID As TextBox
+    Friend WithEvents txtName As TextBox
+    Friend WithEvents cmbCategory As ComboBox
+    Friend WithEvents txtQty As TextBox
+    Friend WithEvents txtPrice As TextBox
+    Friend WithEvents txtSearch As TextBox
+    Friend WithEvents btnAdd As Button
+    Friend WithEvents btnUpdate As Button
+    Friend WithEvents btnDelete As Button
+    Friend WithEvents btnClear As Button
+    Friend WithEvents dgvProducts As DataGridView
 End Class
