@@ -229,6 +229,9 @@ Partial Class Product
         Me.btnPrint.Text = "Print Report"
         Me.btnPrint.UseVisualStyleBackColor = True
         '
+        'PrintDocument1
+        '
+        '
         'PrintPreviewDialog1
         '
         Me.PrintPreviewDialog1.AutoScrollMargin = New System.Drawing.Size(0, 0)
@@ -263,6 +266,7 @@ Partial Class Product
         Me.Controls.Add(Me.cmbCategory)
         Me.Controls.Add(Me.txtName)
         Me.Controls.Add(Me.txtID)
+        Me.Icon = CType(resources.GetObject("$this.Icon"), System.Drawing.Icon)
         Me.Name = "Product"
         Me.Text = "Product"
         CType(Me.dgvProducts, System.ComponentModel.ISupportInitialize).EndInit()
